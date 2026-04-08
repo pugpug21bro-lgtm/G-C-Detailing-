@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Book a Detail | G&amp;C Detailing Ottawa</title>
+  <meta name="description" content="Book your mobile car detailing appointment with G&C Detailing in Ottawa. Easy online booking with instant price estimate." />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>✨</text></svg>" />
+</head>
+<body>
+
+  <!-- ====== NAVIGATION ====== -->
+  <nav class="nav">
+    <div class="container nav-inner">
+      <a href="index.html" class="nav-logo">G<span>&amp;</span>C Detailing</a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="booking.html" class="active">Book</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="nav-cta">
+        <a href="booking.html" class="btn btn-primary">Book Now</a>
+      </div>
+      <div class="nav-hamburger" role="button" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+  </nav>
+
+  <div class="nav-mobile">
+    <a href="index.html">Home</a>
+    <a href="services.html">Services</a>
+    <a href="booking.html">Book Now</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+  </div>
+
+  <!-- ====== BOOKING SECTION ====== -->
+  <section class="section booking-section" style="padding-top:140px;">
+    <div class="container">
+      <div class="booking-grid">
+
+        <!-- Left: Info -->
+        <div class="booking-info fade-up">
+          <span class="section-label">Book Online</span>
+          <h2>Schedule Your<br><em style="font-style:normal;color:var(--gold);">Mobile Detail</em></h2>
+          <p>Fill out the form and we'll confirm your appointment within a few hours. We come to your home, office, or wherever is most convenient for you in Ottawa.</p>
+
+          <div class="booking-perks">
+            <div class="booking-perk">
+              <div class="booking-perk-icon">📍</div>
+              <span>We come to your location anywhere in Ottawa</span>
+            </div>
+            <div class="booking-perk">
+              <div class="booking-perk-icon">⏱️</div>
+              <span>Flexible scheduling — mornings, evenings &amp; weekends</span>
+            </div>
+            <div class="booking-perk">
+              <div class="booking-perk-icon">💳</div>
+              <span>Pay after service — e-Transfer, cash, or card</span>
+            </div>
+            <div class="booking-perk">
+              <div class="booking-perk-icon">✅</div>
+              <span>We'll confirm your booking within a few hours</span>
+            </div>
+          </div>
+
+          <!-- Pricing reference -->
+          <div style="margin-top:40px;background:var(--black-3);border:1px solid rgba(255,255,255,0.07);border-radius:12px;padding:28px;">
+            <h3 style="font-size:1.1rem;margin-bottom:16px;">Quick Pricing Reference</h3>
+            <div style="display:flex;flex-direction:column;gap:10px;">
+              <div style="display:flex;justify-content:space-between;font-size:0.875rem;padding-bottom:10px;border-bottom:1px solid rgba(255,255,255,0.06);">
+                <span style="color:var(--gray);">Exterior Detail</span>
+                <span style="color:var(--gold);font-weight:600;">$40 – $70</span>
+              </div>
+              <div style="display:flex;justify-content:space-between;font-size:0.875rem;padding-bottom:10px;border-bottom:1px solid rgba(255,255,255,0.06);">
+                <span style="color:var(--gray);">Interior Detail</span>
+                <span style="color:var(--gold);font-weight:600;">$120 – $160</span>
+              </div>
+              <div style="display:flex;justify-content:space-between;font-size:0.875rem;">
+                <span style="color:var(--gray);">Full Detail</span>
+                <span style="color:var(--gold);font-weight:600;">$160 – $220</span>
+              </div>
+            </div>
+            <a href="services.html" style="display:inline-block;margin-top:16px;font-size:0.78rem;color:var(--gold);">View full pricing →</a>
+          </div>
+        </div>
+
+        <!-- Right: Form -->
+        <div class="form-card fade-up">
+          <h3 style="font-size:1.4rem;margin-bottom:6px;">Book Your Appointment</h3>
+          <p style="color:var(--gray);font-size:0.875rem;margin-bottom:28px;">We'll reach out to confirm time and details.</p>
+
+          <form id="bookingForm" novalidate>
+
+            <!-- Name & Phone -->
+            <div class="form-row">
+              <div class="form-group">
+                <label class="form-label" for="name">Full Name</label>
+                <input type="text" id="name" class="form-input" placeholder="John Smith" required />
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="phone">Phone Number</label>
+                <input type="tel" id="phone" class="form-input" placeholder="(613) 555-0123" required />
+              </div>
+            </div>
+
+            <!-- Address -->
+            <div class="form-group">
+              <label class="form-label" for="address">Service Address</label>
+              <input type="text" id="address" class="form-input" placeholder="123 Main St, Ottawa, ON" required />
+            </div>
+
+            <!-- Vehicle & Service -->
+            <div class="form-row">
+              <div class="form-group">
+                <label class="form-label" for="vehicleType">Vehicle Size</label>
+                <select id="vehicleType" class="form-select" required>
+                  <option value="" disabled selected>Select size</option>
+                  <option value="small">Small — Sedan, Coupe</option>
+                  <option value="medium">Medium — SUV, Minivan</option>
+                  <option value="large">Large — Truck, Full SUV</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="serviceType">Service</label>
+                <select id="serviceType" class="form-select" required>
+                  <option value="" disabled selected>Select service</option>
+                  <option value="exterior">Exterior Detail</option>
+                  <option value="interior">Interior Detail</option>
+                  <option value="full">Full Detail</option>
+                </select>
+              </div>
+            </div>
+
+            <!-- Preferred Date -->
+            <div class="form-group">
+              <label class="form-label" for="preferredDate">Preferred Date</label>
+              <input type="date" id="preferredDate" class="form-input" />
+            </div>
+
+            <!-- Add-Ons -->
+            <div class="form-group">
+              <label class="form-label">Add-Ons (Optional)</label>
+              <div class="addons-checkboxes">
+                <label class="addon-check">
+                  <input type="checkbox" value="pethair" />
+                  <div class="addon-check-box"></div>
+                  <span>Pet Hair Removal (+$40)</span>
+                </label>
+                <label class="addon-check">
+                  <input type="checkbox" value="shampoo" />
+                  <div class="addon-check-box"></div>
+                  <span>Seat Shampoo (+$40/row)</span>
+                </label>
+                <label class="addon-check">
+                  <input type="checkbox" value="headlight" />
+                  <div class="addon-check-box"></div>
+                  <span>Headlight Restore (+$40)</span>
+                </label>
+                <label class="addon-check">
+                  <input type="checkbox" value="engine" />
+                  <div class="addon-check-box"></div>
+                  <span>Engine Bay (+$50)</span>
+                </label>
+                <label class="addon-check">
+                  <input type="checkbox" value="wax" />
+                  <div class="addon-check-box"></div>
+                  <span>Wax Protection (+$40)</span>
+                </label>
+              </div>
+            </div>
+
+            <!-- Notes -->
+            <div class="form-group">
+              <label class="form-label" for="notes">Additional Notes</label>
+              <textarea id="notes" class="form-textarea" rows="3" placeholder="Anything we should know about your vehicle?"></textarea>
+            </div>
+
+            <!-- Estimated Price -->
+            <div class="price-estimate">
+              <div>
+                <div class="price-estimate-label">Estimated Total</div>
+                <div style="font-size:0.72rem;color:var(--gray-2);margin-top:2px;">Select vehicle &amp; service to calculate</div>
+              </div>
+              <div class="price-estimate-value" id="estimatedPrice">$—</div>
+            </div>
+
+            <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;padding:16px;">
+              Request Booking ✓
+            </button>
+
+            <p style="text-align:center;font-size:0.75rem;color:var(--gray-2);margin-top:14px;">We'll confirm your appointment within a few hours via phone or text.</p>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== FOOTER ====== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-logo">G<span>&amp;</span>C Detailing</div>
+          <p class="footer-tagline">Ottawa's premium mobile car detailing service. We bring the detail shop to your driveway.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Navigate</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="booking.html">Book Now</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <ul>
+            <li><a href="tel:+16135550123">📞 (613) 555-0123</a></li>
+            <li><a href="mailto:info@gcdetailing.ca">✉️ info@gcdetailing.ca</a></li>
+            <li><a href="https://instagram.com/gcdetailing" target="_blank" rel="noopener">📸 @gcdetailing</a></li>
+            <li><a href="#">📍 Ottawa, ON</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2024 G&amp;C Detailing. All rights reserved.</p>
+        <div class="footer-social">
+          <a href="https://instagram.com/gcdetailing" target="_blank" rel="noopener" aria-label="Instagram">📸</a>
+          <a href="tel:+16135550123" aria-label="Phone">📞</a>
+          <a href="mailto:info@gcdetailing.ca" aria-label="Email">✉️</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
